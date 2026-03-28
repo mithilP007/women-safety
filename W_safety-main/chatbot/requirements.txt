@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+google-genai
+flask
+flask-cors
+python-dotenv
+requests
+flask==3.0.0
+flask-cors==4.0.0
+twilio
